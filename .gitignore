@@ -1,0 +1,42 @@
+# Python e ferramentas
+/local/
+/configs/local/
+/tests/
+/scripts/
+/docs/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Credenciais e configuração local
+/safebox-ia.code-workspace
+/.vscode/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+*.log
+
+# Dados e resultados locais
+data/**
+!data/**/
+!data/**/.gitkeep
+/data/local/
+/models/local/
+/models/safebox-yolo26m-v3/local/
+/outputs/
+runs/
+
+# Sistema operacional
+.DS_Store

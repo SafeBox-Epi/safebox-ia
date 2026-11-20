@@ -1,0 +1,11 @@
+path: /home/erivandocastro/Documents/safebox-ia/data/split-dataset-v3
+train: train/images
+val: val/images
+test: test/images
+nc: 5
+names:
+  0: person
+  1: helmet
+  2: vest
+  3: mask
+  4: goggles

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safebox-ia"
+version = "0.1.0"
+description = "Módulo de visão computacional do SafeBox EPI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+# Instalar a distribuição CPU/CUDA do PyTorch antes de instalar vision.
+# Versões do ambiente validado ficam em requirements.txt; api é uma etapa futura.
+[project.optional-dependencies]
+vision = ["ultralytics"]
+api = ["fastapi", "uvicorn", "python-multipart"]
+demo = ["gradio==6.31.0"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = []
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+cache-dir = "local/cache/ruff"
+extend-exclude = ["local"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+cache_dir = "local/cache/pytest"
+norecursedirs = ["local"]

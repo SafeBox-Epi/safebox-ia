@@ -1,0 +1,50 @@
+{
+  "saved_at_utc": "2026-11-20T21:22:41.920457+00:00",
+  "model": "best.pt",
+  "sha256": "d9e498afa43f766c162b40d8cac1c99d5ab5879a6fb6ff63cd10bb6d04fff642",
+  "bytes": 44020633,
+  "source_checkpoint": "outputs/training/yolo26m-curated-v3/weights/best.pt",
+  "training_run": "outputs/training/yolo26m-curated-v3",
+  "best_epoch": 70,
+  "epochs_completed": 90,
+  "stop_reason": "EarlyStopping: 20 epochs without validation mAP50-95 improvement",
+  "selection_metric": "validation mAP50-95",
+  "validation_metrics": {
+    "metrics/precision(B)": 0.91232,
+    "metrics/recall(B)": 0.88524,
+    "metrics/mAP50(B)": 0.9236,
+    "metrics/mAP50-95(B)": 0.54252
+  },
+  "final_best_checkpoint_validation_metrics": {
+    "metrics/precision(B)": 0.9126947740125081,
+    "metrics/recall(B)": 0.8850632451053615,
+    "metrics/mAP50(B)": 0.9237364291671424,
+    "metrics/mAP50-95(B)": 0.5424799733152449
+  },
+  "final_validation_note": "Performed after epoch 90 on best.pt selected at epoch 70; epoch in latest-metrics.json denotes time of logging, not selected checkpoint.",
+  "classes": {
+    "0": "person",
+    "1": "helmet",
+    "2": "vest",
+    "3": "mask",
+    "4": "goggles"
+  },
+  "initial_weights": "models/pretrained/yolo26m.pt",
+  "initial_weights_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "resumed_from": null,
+  "initialized_from_v2_or_smoke": false,
+  "test_evaluated": true,
+  "test_images_reserved": 507,
+  "dataset_config": "configs/dataset-v3.yaml",
+  "split_manifest": "outputs/full-dataset-split-v3/manifest.json",
+  "split_manifest_sha256": "fd41089837a6d149f74b0ea5d310c97431b2059584befa43e9ac2d5177e82b32",
+  "training_provenance": "outputs/training/v3-provenance",
+  "v2_preserved": true,
+  "test_report": "outputs/evaluation/yolo26m-v3-test/metrics.json",
+  "test_metrics": {
+    "precision": 0.9321090621104672,
+    "recall": 0.8266003849328942,
+    "map50": 0.8957600139318462,
+    "map50_95": 0.5161364595397433
+  }
+}

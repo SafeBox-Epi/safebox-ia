@@ -1,0 +1,55 @@
+# V3: pesos oficiais COCO intactos; sem ajuste ou estado de qualquer SafeBox anterior.
+model: models/local/pretrained/yolo26m.pt
+data: configs/dataset-v3.yaml
+project: outputs/training
+name: yolo26m-curated-v3
+tensorboard: true
+training:
+  epochs: 100
+  patience: 20
+  imgsz: 640
+  batch: 8
+  device: 0
+  workers: 4
+  seed: 20261120
+  deterministic: true
+  optimizer: auto
+  pretrained: true
+  amp: true
+  cache: false
+  val: true
+  split: val
+  save: true
+  save_period: 10
+  plots: true
+  fraction: 1.0
+  compile: false
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  shear: 0.0
+  perspective: 0.0
+  flipud: 0.0
+  fliplr: 0.5
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  mosaic: 0.5
+  close_mosaic: 10
+  mixup: 0.0
+  cutmix: 0.0
+  copy_paste: 0.0
+  freeze: 0
+smoke:
+  name: yolo26m-v3-smoke
+  train_images: 64
+  val_images: 32
+  epochs: 3
+  patience: 3
+  workers: 2
+  save_period: 1
+  close_mosaic: 0
+  dataset_dir: local/smoke-dataset-v3
+split_manifest: outputs/full-dataset-split-v3/manifest.json
+initial_weights_sha256: 401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7
+fresh_start_only: true

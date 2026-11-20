@@ -1,0 +1,25 @@
+schema: safebox-five-classes-v1
+nc: 5
+names:
+  0: person
+  1: helmet
+  2: vest
+  3: mask
+  4: goggles
+definitions:
+  person: Pessoa inteira ou parte visível identificável.
+  helmet: Capacete de segurança de qualquer cor.
+  vest: Colete de segurança ou jaqueta refletiva. Não inclui automaticamente uniforme,
+    avental ou macacão.
+  mask: Máscara cirúrgica ou respirador de proteção. Não inclui viseira, máscara de
+    solda ou óculos.
+  goggles: Óculos de proteção transparentes ou escuros. Não inclui óculos de grau
+    comuns ou de sol sem função de proteção ocupacional.
+dataset: data/full-dataset
+splits_defined: true
+training_ready: true
+mapping: outputs/full-dataset-build/class-standardization/mapping.json
+split_dataset: data/split-dataset-v3
+split_config: configs/dataset-v3.yaml
+previous_v2_split: data/local/split-dataset-v2
+split_manifest: outputs/full-dataset-split-v3/manifest.json
