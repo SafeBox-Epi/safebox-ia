@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 dependencies = []
 
 # Instalar a distribuição CPU/CUDA do PyTorch antes de instalar vision.
-# Versões do ambiente validado ficam em requirements.txt; api é uma etapa futura.
+# Versões do ambiente de treino ficam em requirements.txt e da API em requirements-api.txt.
 [project.optional-dependencies]
 vision = ["ultralytics"]
 api = ["fastapi", "uvicorn", "python-multipart"]

@@ -1,0 +1,12 @@
+*
+!requirements-api.txt
+!app/
+!app/__init__.py
+!app/src/
+!app/src/api.py
+!app/src/inference.py
+!app/src/runtime.py
+!models/
+!models/safebox-yolo26m-v3/
+!models/safebox-yolo26m-v3/best.pt
+!models/safebox-yolo26m-v3/metadata.json

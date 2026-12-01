@@ -39,6 +39,24 @@ A função aceita caminho, bytes de imagem ou imagem PIL. Retorna um dicionário
 
 As caixas estão em **pixels da imagem com orientação EXIF aplicada**. Para desenhar, use `(x1, y1)`, largura `x2-x1` e altura `y2-y1`. Escale as coordenadas se redimensionar a imagem. Sem detecções, a lista fica vazia.
 
+## API de inferência
+
+O Docker Compose do `safebox-web` usa este repositório como contexto do serviço `vision`. A imagem usa o modelo v3 em CPU e responde a `GET /health` assim que termina o aquecimento. O `POST /analyze` recebe bytes JPEG e devolve o mesmo JSON de `analyze_image`. O backend adapta `goggles` para a chave de EPI `glasses` e aplica as regras de conformidade.
+
+Para testar o serviço isolado, construa e execute a imagem localmente.
+
+```bash
+docker build -t safebox-vision .
+docker run --rm -p 127.0.0.1:8001:8000 safebox-vision
+```
+
+Em outro terminal, confira a saúde do serviço e envie um JPEG.
+
+```bash
+curl --fail http://127.0.0.1:8001/health
+curl --fail -H 'Content-Type: image/jpeg' --data-binary @funcionario.jpg http://127.0.0.1:8001/analyze
+```
+
 ## Demonstração
 
 ```bash
